@@ -1,0 +1,90 @@
+{
+  "author": "Zoro",
+  "bin": {
+    "unplugin-temporal": "./src/cli.js"
+  },
+  "dependencies": {
+    "unplugin": "^3.7.0"
+  },
+  "description": "Build plugin that injects the Temporal polyfill only when your browser targets lack native Temporal \u2014 decided at build time from bundled support data, with a report explaining the decision.",
+  "devDependencies": {
+    "temporal-polyfill": "^1.0.9"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "default": "./src/index.js",
+      "types": "./index.d.ts"
+    },
+    "./esbuild": {
+      "default": "./src/esbuild.js",
+      "types": "./index.d.ts"
+    },
+    "./package.json": "./package.json",
+    "./rolldown": {
+      "default": "./src/rolldown.js",
+      "types": "./index.d.ts"
+    },
+    "./rollup": {
+      "default": "./src/rollup.js",
+      "types": "./index.d.ts"
+    },
+    "./rspack": {
+      "default": "./src/rspack.js",
+      "types": "./index.d.ts"
+    },
+    "./vite": {
+      "default": "./src/vite.js",
+      "types": "./index.d.ts"
+    },
+    "./webpack": {
+      "default": "./src/webpack.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "temporal",
+    "polyfill",
+    "unplugin",
+    "vite",
+    "rollup",
+    "webpack",
+    "esbuild",
+    "baseline",
+    "browserslist"
+  ],
+  "license": "MIT",
+  "name": "unplugin-temporal",
+  "peerDependencies": {
+    "temporal-polyfill": "^1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "temporal-polyfill": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "check": "node src/cli.js check --targets \"chrome 144, firefox 139, safari 17\"",
+    "test": "node --test test/*.test.js"
+  },
+  "type": "module",
+  "types": "./index.d.ts",
+  "version": "0.1.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zoroabc2601-pixel/unplugin-temporal.git"
+  },
+  "homepage": "https://github.com/zoroabc2601-pixel/unplugin-temporal#readme",
+  "bugs": {
+    "url": "https://github.com/zoroabc2601-pixel/unplugin-temporal/issues"
+  }
+}

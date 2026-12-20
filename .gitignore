@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dist-*/
+examples/basic/dist*/
+examples/basic/node_modules/
+*.tgz
